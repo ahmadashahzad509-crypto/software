@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Form</title>
+    <style>
+        h1{
+            text-align: center;
+            border: 3px solid black;
+            background-color:rgb(0, 0, 0);
+            color: aliceblue;
+        }
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            margin: 15px 30px;
+            font-size: 17px;
+            padding: 8px;
+        .container{
+            border: 3px solid black;
+            background-color: rgb(225, 230, 225);
+            padding: 5px 20px 15px 20px;
+            border-radius: 4px;
+        }
+       input[type="text"],
+       input[type="email"],
+       input[type="number"],
+       input[type="password"],
+       input[type="date"],
+       select,
+         textarea
+         {
+          width: 100%;
+          padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+         }
+         fieldset{
+            border: 3px solid black;
+            background-color: rgb(255, 255, 255);
+         }
+         input[type="submit"]{
+            background-color:green;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width:100%;
+            cursor: pointer;
+         }
+         input[type="submit"]:hover{
+            background-color: rgb(156, 91, 216);
+         }
+         h2{
+            color: rgb(255, 255, 255);
+            background-color: rgb(0, 0, 0);
+         }
+
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+    <form action="Text" method="get">
+        <h1>Payment form</h1>
+        <h2>Contact information</h2>
+    <p>Name:  <input type="text" name="name" required></p>
+    <p>
+        <fieldset> 
+            <legend>  GENDER</legend>
+        Male: <input type="radio" name="gender" id="Male" required>
+        Female: <input type="radio" name="gender" id="female" required>
+        </fieldset>
+        <P>Adress: <textarea name="adress" id="adress" rows="10"cols="100"></textarea></P>
+        <p>Email: <input type="email" name="email" id="email" required></p>
+        <p>Pincode:  <input type="number" name="pincode" id="pincode" required></p>
+        <h2>Payment information</h2>
+        <p>Card type:
+           <select name="card_type" id="card_type">
+            <option value="">---Select a Card Type---</option>
+            <option value="visa">visa</option>
+            <option value="Master card">Master card</option>
+           </select>
+        </p>
+        <p>Card number  <input type="number" name="card_number" id="card_number" required></p>
+    </p>
+    <p> Exepriation Number  : <input type="date" name="exp_date" id="exp_date" required></p>
+    <input type="submit" value="pay now">
+    <br>
+    <a href="http://www.google.com" target="_blank">Google</a>
+    </form>
+</body>
+</div>
+</html>
